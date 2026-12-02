@@ -1,0 +1,15 @@
+menu "Configuracion WiFi Tostador"
+
+    config TOSTADOR_WIFI_SSID
+        string "Nombre de la red WiFi (SSID)"
+        default "TP-LINK_DDAE"
+        help
+            Nombre del hotspot del celular al que se conectara el ESP32.
+
+    config TOSTADOR_WIFI_PASSWORD
+        string "Clave de la red WiFi"
+        default "24890717"
+        help
+            Clave del hotspot (minimo 8 caracteres).
+
+endmenu
